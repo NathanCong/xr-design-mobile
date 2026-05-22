@@ -1,0 +1,49 @@
+#
+# EditorConfig 官网（http://editorconfig.org）
+#
+root = true
+
+#
+# 通用配置
+#
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+#
+# 模板文件
+#
+[*.{html}]
+indent_style = space
+indent_size = 2
+
+#
+# 样式文件
+#
+[*.less]
+indent_style = space
+indent_size = 2
+
+#
+# 脚本文件
+#
+[{*.ts}]
+indent_style = space
+indent_size = 2
+
+#
+# 配置文件
+#
+[{*.json,*.yaml}]
+indent_style = space
+indent_size = 2
+
+#
+# 说明文件
+#
+[*.md]
+trim_trailing_whitespace = false

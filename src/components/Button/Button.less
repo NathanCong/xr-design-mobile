@@ -1,0 +1,47 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .08s ease, box-shadow .08s ease, opacity .12s ease;
+  user-select: none;
+  border: 1px solid transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active { transform: translateY(1px); }
+
+.btn.primary {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(37,99,235,0.12);
+}
+
+.btn.secondary {
+  background: #fff;
+  color: #111827;
+  border-color: #e5e7eb;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.04);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #2563eb;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.btn.sm { padding: 0.25rem 0.6rem; font-size: 0.85rem; border-radius: 8px; }
+.btn.md { padding: 0.5rem 1rem; font-size: 1rem; }
+.btn.lg { padding: 0.75rem 1.25rem; font-size: 1.05rem; }
+
+.btn[disabled], .btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
