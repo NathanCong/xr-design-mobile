@@ -2,6 +2,9 @@ import { defineConfig } from 'vite'
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { resolve } from 'path'
 
+/**
+ * Vite 官网（https://vitejs.dev/）
+ */
 export default defineConfig({
   plugins: [
     svelte()
@@ -11,22 +14,26 @@ export default defineConfig({
       '@': resolve(__dirname, 'src/')
     }
   },
+  server: {
+    host: 'localhost',
+    port: 5173,
+    open: true,
+  },
   build: {
-    lib: {
-      entry: resolve(__dirname, 'src/main.ts'),
-      name: 'MobileSvelteComponents',
-      fileName: 'main',
-      formats: ['es', 'umd'],
-    },
+    outDir: 'dist',
     rolldownOptions: {
       input: {
         main: resolve(__dirname, 'src/main.ts'),
       },
       output: {
         assetFileNames: '[name]/style.css',
-        chunkFileNames: '[name]/main.js',
         entryFileNames: '[name]/main.js',
       },
+    },
+    lib: {
+      entry: resolve(__dirname, 'src/main.ts'),
+      fileName: 'xr-design-mobile',
+      formats: ['es', 'umd'],
     },
   },
 })

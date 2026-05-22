@@ -1,12 +1,16 @@
 <script lang="ts">
-	// Import component styles (extracted to a separate less file)
 	import './Button.less'
 
+  /**
+   * Props
+   */
 	export let variant: 'primary' | 'secondary' | 'ghost' = 'primary'
 	export let size: 'sm' | 'md' | 'lg' = 'md'
 	export let disabled: boolean = false
 
-	// New API: use a callback prop instead of the deprecated `createEventDispatcher`
+  /**
+   * Events
+   */
 	export let onClick: ((e: MouseEvent) => void) | undefined = undefined
 
 	function handleClick(e: MouseEvent) {
@@ -23,5 +27,3 @@
 >
 	<slot>Button</slot>
 </button>
-
-<!-- component styles are imported from Button.less -->
